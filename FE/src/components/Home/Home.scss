@@ -1,0 +1,253 @@
+.home-home-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.home-home-banner h1 {
+  font-size: 36px;
+  font-weight: bold;
+  color: #fff;
+  text-align: center;
+}
+
+.home-home-separator {
+  height: 1px;
+  width: 100%;
+  border-bottom: 1px solid #ccc;
+  margin-top: 10px;
+}
+
+.home-home-category-filter {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.home-home-me-2 {
+  margin-right: 0.5rem;
+}
+
+.home-home-mt-2 {
+  margin-top: 0.5rem;
+}
+
+.home-home-mb-4 {
+  margin-bottom: 1.5rem;
+}
+
+.home-home-category-filter label {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.home-home-category-filter select {
+  padding: 6px 12px;
+  font-size: 14px;
+  margin-left: 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.home-home-form-check {
+  margin-left: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.home-home-form-check-input {
+  margin-right: 5px;
+}
+
+.home-home-form-check-label {
+  font-size: 14px;
+  color: #fff;
+}
+
+.home-home-posts-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  justify-items: center;
+  margin-top: 20px;
+}
+
+.home-home-post-card {
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  position: relative;
+  transition: transform 0.3s;
+}
+
+.home-home-post-card:hover {
+  transform: translateY(-5px);
+}
+
+.home-home-image-container {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.home-home-image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.home-home-date {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  padding: 5px;
+  border-radius: 4px;
+}
+
+.home-home-heart-icon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.home-home-post-content {
+  padding: 15px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.home-home-post-content h3 {
+  margin: 0 0 10px 0;
+  font-size: 18px;
+}
+
+.home-home-post-content p {
+  flex-grow: 1;
+  margin: 0;
+  color: #555;
+  font-size: 14px;
+  line-height: 1.4;
+  max-height: 80px;
+  overflow: hidden;
+}
+
+.home-home-pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.page-btn {
+  margin: 0 5px;
+  padding: 6px 12px;
+  border: none;
+  background-color: #eee;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.page-btn:hover {
+  background-color: #ddd;
+}
+
+.page-btn.active {
+  background-color: #007bff;
+  color: white;
+  font-weight: bold;
+}
+
+.home-slider {
+  margin-bottom: 30px;
+
+  .slider-item {
+    position: relative;
+    cursor: pointer;
+
+    .slider-img-wrapper {
+      position: relative;
+      height: 400px;
+      overflow: hidden;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .slider-caption {
+        position: absolute;
+        bottom: 30px;
+        left: 30px;
+        background: rgba(0, 0, 0, 0.6);
+        color: white;
+        padding: 20px;
+        border-radius: 8px;
+        max-width: 60%;
+      }
+    }
+  }
+}
+
+// dưới đoạn này là video
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin: 40px 0;
+  padding: 20px;
+  background-color: #fdfdfd;
+  border-top: 2px solid #ccc;
+}
+
+.bottom>div:first-child {
+  flex: 1;
+  max-width: 600px;
+}
+
+#video-description {
+  font-size: 16px;
+  font-weight: 500;
+  margin-top: 8px;
+  color: #333;
+}
+
+.separatorvideo {
+  width: 2px;
+  background-color: #ccc;
+  height: 100%;
+  margin: 0 20px;
+}
+
+.bottom>div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.video {
+  display: flex;
+  flex-direction: column;
+}
+
+.separatorvideobottom {
+  height: 1px;
+  background-color: #ddd;
+  margin-top: 10px;
+}
+
+// cho tới đây là hết

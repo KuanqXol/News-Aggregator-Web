@@ -1,0 +1,86 @@
+.footer {
+    background-color: #222;
+    color: #ddd;
+    padding: 40px 30px 20px;
+    font-family: 'Arial', sans-serif;
+
+    .footer-container {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .footer-section {
+        flex: 1;
+        min-width: 250px;
+
+        h4 {
+            font-size: 18px;
+            color: #fff;
+            margin-bottom: 15px;
+            position: relative;
+
+            &::after {
+                content: '';
+                width: 40px;
+                height: 2px;
+                background-color: #b30000;
+                position: absolute;
+                left: 0;
+                bottom: -5px;
+            }
+        }
+
+        p,
+        li {
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+
+            li {
+                margin-bottom: 10px;
+                display: flex;
+                align-items: center;
+
+                i {
+                    margin-right: 10px;
+                    color: #b30000;
+                    min-width: 20px;
+                }
+
+                a {
+                    color: #ddd;
+                    text-decoration: none;
+
+                    &:hover {
+                        color: #b30000;
+                    }
+                }
+            }
+        }
+    }
+
+    // Optional: bottom small bar
+    &::after {
+        content: '© 2025 The PTIT Time. All rights reserved.';
+        display: block;
+        text-align: center;
+        margin-top: 30px;
+        font-size: 13px;
+        color: #777;
+    }
+}
+
+// Responsive
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

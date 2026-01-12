@@ -1,0 +1,97 @@
+.post-detail-container {
+    display: flex;
+    gap: 40px;
+    padding: 30px 60px;
+    background-color: #f8f8f8;
+
+    @media (max-width: 768px) {
+        flex-direction: column;
+        padding: 20px;
+    }
+}
+
+// =========================
+// Nội dung bài báo chính
+// =========================
+.main-post {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    flex-grow: 1;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.08);
+
+    h1 {
+        font-size: 30px;
+        color: #b30000;
+        margin-bottom: 20px;
+        font-weight: bold;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+        border-radius: 6px;
+        margin-bottom: 20px;
+    }
+
+    .post-meta {
+        font-size: 14px;
+        color: #888;
+        margin-bottom: 20px;
+        border-bottom: 1px solid #eee;
+        padding-bottom: 10px;
+    }
+
+    .post-content {
+        font-size: 16px;
+        color: #333;
+        line-height: 1.7;
+        white-space: pre-wrap;
+    }
+}
+
+// =========================
+// Sidebar bài viết liên quan
+// =========================
+.related-posts {
+    width: 300px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.06);
+
+    h5 {
+        font-size: 18px;
+        font-weight: bold;
+        margin-bottom: 20px;
+        color: #b30000;
+    }
+
+    .related-item {
+        margin-bottom: 20px;
+        border-bottom: 1px solid #eee;
+        padding-bottom: 10px;
+        transition: all 0.3s;
+
+        &:hover h6 {
+            color: #b30000;
+        }
+
+        img {
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+
+        h6 {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 6px;
+            color: #333;
+        }
+
+        p {
+            font-size: 14px;
+            color: #555;
+        }
+    }
+}

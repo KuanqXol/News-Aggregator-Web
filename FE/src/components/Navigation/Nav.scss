@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css?family=Raleway:500');
+@import url('https://fonts.googleapis.com/css?family=Holtwood+One+SC');
+@import url('https://code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css');
+
+body {
+  font-family: 'Raleway', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff;
+}
+
+.nav-header {
+  width: 100%;
+  background-color: #ffffff;
+  border-bottom: 1px solid #ddd;
+  font-family: 'Arial', sans-serif;
+  color: #222;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+// Top section: Logo + Auth
+.nav-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #ffffff;
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0; // ⚠ Ngăn logo bị co nhỏ khi thiếu không gian
+
+  i {
+    font-size: 50px;
+    color: #b30000;
+  }
+
+  h1 {
+    font-size: 28px; // Lớn hơn 24px cũ
+    margin: 0;
+    font-weight: bold;
+    color: #222;
+
+    span {
+      color: #b30000;
+    }
+  }
+}
+
+
+.nav-auth-container button {
+  margin-left: 10px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nav-login-btn,
+.nav-signup-btn {
+  background-color: #b30000;
+  color: #fff;
+
+  &:hover {
+    background-color: #8c0000;
+  }
+}
+
+.nav-profile-btn {
+  background-color: #f1f1f1;
+  color: #333;
+
+  &:hover {
+    background-color: #ddd;
+  }
+}
+
+.nav-logout-btn {
+  background-color: #444;
+  color: #fff;
+
+  &:hover {
+    background-color: #222;
+  }
+}
+
+// Separator line
+.nav-separator {
+  height: 1px;
+  background-color: #ccc;
+  margin: 0 30px;
+}
+
+// Bottom section: Menu + Search
+.nav-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+  background-color: #fafafa;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-menu li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  font-size: 15px;
+  transition: color 0.3s;
+
+  &:hover {
+    color: #b30000;
+  }
+
+  &.active {
+    color: #b30000;
+    font-weight: bold;
+  }
+}
+
+.nav-search-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#nav-search-box {
+  padding: 7px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  width: 220px;
+  transition: border 0.3s;
+
+  &:focus {
+    border-color: #b30000;
+    outline: none;
+  }
+}
+
+.nav-search-bar button {
+  padding: 7px 14px;
+  background-color: #b30000;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+
+  &:hover {
+    background-color: #8c0000;
+  }
+}
+
+// Responsive
+@media (max-width: 768px) {
+
+  .nav-top,
+  .nav-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-auth-container {
+    margin-top: 10px;
+  }
+
+  .nav-menu {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav-search-bar {
+    margin-top: 10px;
+    width: 100%;
+
+    input {
+      width: 100%;
+    }
+  }
+}

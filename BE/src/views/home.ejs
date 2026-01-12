@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The PTIT Time - Lễ hội chia sẻ kiến thức lớn nhất năm</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="java.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="divheader">
+            <div class="snip1248">
+                <i class="ion-android-globe"></i>
+                <h1><span>The PTIT Time</span></h1>
+            </div>
+            <div class="separator1"></div>
+            <nav>
+                <ul class="snip1490">
+                    <li><a href="#">Trang chủ</a></li>
+                    <li><a href="noidung/taichinh.html">Tài chính</a></li>
+                    <li><a href="noidung/chinhtri.html">Chính trị</a></li>
+                    <li><a href="noidung/xahoi.html">Xã hội</a></li>
+                    <li><a href="#" id="thanhvien">Liên hệ với chúng tôi</a></li>
+                </ul>
+            </nav>
+            <div class="separator1"></div>
+            <div class="search-bar">
+                <input type="text" id="search-box" placeholder="Tìm kiếm trên The PTIT Time"
+                    onkeyup="showSuggestions(this.value)">
+                <div id="suggestions-box" class="suggestions"></div>
+                <button type="submit">Tìm kiếm</button>
+            </div>
+
+            <div class="popup">
+                <div class="popup-content">
+                    <span class="close">&times;</span>
+                    <div class="information">
+                        <div class="avatar-container">
+                            <img src="component/imgage/Damquangson.jpg" alt="Dam Quang Son" class="avatar">
+                        </div>
+                        <p>Họ và tên: Đàm Quang Sơn</p>
+                        <p>Mã sinh viên: B22DCKH103</p>
+                        <p>Email: sondq.b22kh103@stu.ptit.edu.vn </p>
+                    </div>
+
+                </div>
+            </div>
+            <div id="overlay" class="overlay"></div>
+            <div class="separator1"></div>
+            <div class="container1">
+                <a href="/user">
+                    <button class="login-btn">Đăng nhập</button>
+                </a>
+                <a href="/user">
+                    <button class="signup-btn">Đăng ký</button>
+                </a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <div class="banner">
+                <h1 style="color: aliceblue;">Những Bài Báo Mới Nhất</h1>
+            </div>
+            <div class="separator"></div>
+
+            <div class="posts">
+                <% postList.forEach(function(item,index) { %>
+                    <figure class="snip1208">
+                        <img src="/imgage/ngohanoi.jpg" alt="ngohanoi">
+                        <div class="date"><span class="day">24</span><span class="month">May</span></div><i
+                            class="ion-film-marker"></i>
+                        <figcaption>
+                            <div>
+                                <h3>
+                                    <%= item.title %>
+                                </h3>
+                                <p>
+                                    <%= item.description %>
+                                </p>
+                            </div>
+                            <button>Đọc thêm</button>
+                        </figcaption><a href="#"></a>
+                    </figure>
+                    <% }); %>
+            </div>
+        </div>
+        <div class="separator"></div>
+        <div class="banner">
+            <h1>Những video HOT trong ngày hôm nay</h1>
+        </div>
+        <div class="separator"></div>
+        <div class="bottom">
+            <div>
+                <iframe width="600" height="400" src="https://www.youtube.com/embed/B32Zsp33HpQ?si=iqveWJTXimnyFtH4"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <p id="video-description">ÁC MỘNG THI ĐẠI HỌC, NƠI NÀO ĐÁNG SỢ NHẤT?</p>
+            </div>
+            <div class="separatorvideo"></div>
+            <div>
+                <div class="video">
+                    <iframe width="250" height="150" src="https://www.youtube.com/embed/8HGVnsw6caI?si=nveJguOgfvDt7rq4"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <p id="video-description">56 người chết trong vụ cháy chung cư mini ở Hà Nội</p>
+                    <div class="separatorvideobottom"></div>
+                </div>
+                <div class="video">
+                    <iframe width="250" height="150" src="https://www.youtube.com/embed/zRS1bRXfmeI?si=D6nUAfQCakhTyREw"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <p id="video-description">Giá vàng hôm nay 9999 ngày 9 tháng 6 năm 2024- GIÁ VÀNG SJC MỚI NHẤT- Bảng
+                        giá vàng 24k 18k 14k 10k</p>
+                    <div class="separatorvideobottom"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section about">
+                <h4>About The PTIT Time</h4>
+                <p>The PTIT Time là một trong những trang báo tổng hợp chi tiết các thông tin về PTIT và thế giới nhanh
+                    nhất...</p>
+                <button class="read-more">Read More</button>
+            </div>
+            <div class="footer-section tweets">
+                <h4>Recent Tweets</h4>
+                <ul>
+                    <li><i class="fa fa-github"></i><a href="https://github.com/sonlethai2810/Webproject">
+                            @WordPress</a> Tháng bắt đầu Project: Ngày 24 Tháng 5 Năm 2024 <br> <span><small> 1 week
+                                ago</small></span></li>
+                    <li><i class="fa fa-github"></i> <a href="https://github.com/sonlethai2810/Webproject">
+                            @WordPress</a> RT @photomatt: Làm việc trong GitHub <br> <span><small> 2 week
+                                ago</small></span></li>
+                </ul>
+            </div>
+            <div class="footer-section contact">
+                <h4>Contact Details</h4>
+                <ul>
+                    <li><a href="index.html"><i class="fa fa-globe"></i> www.theptittime.com</a></li>
+                    <li><a href="mailto:hundam969@gmail.com"><i class="fa fa-envelope"></i>
+                            sondq.b22kh103@stu.ptit.edu.vn</a></li>
+                    <li><i class="fa fa-phone"></i> +84 39 881 9950</li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+
+    <script>
+        document.getElementById("thanhvien").addEventListener("click", function () {
+            document.querySelector(".popup").style.display = "flex";
+        });
+
+        document.querySelector(".close").addEventListener("click", function () {
+            document.querySelector(".popup").style.display = "none";
+        });
+    </script>
+
+</body>
+
+</html>
